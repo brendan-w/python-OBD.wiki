@@ -20,6 +20,8 @@ Query responses
 
 The `query()` function returns `Response` objects. These objects have the following properties:
 
-+ value
-+ unit
-+ raw_data
+| Property | Description                               |
+|----------|-------------------------------------------|
+| value    | The decoded value from the car            |
+| unit     | The units of the decoded value (see [utils.py](https://github.com/brendanwhitfield/python-OBD/blob/master/obd/utils.py#L37-L57)) |
+| raw_data | The raw serial data recieved from the car |
