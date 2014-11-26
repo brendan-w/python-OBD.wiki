@@ -1,6 +1,3 @@
-Sending a command
------------------
-
 Commands are sent to the car by calling the `query()` function. Simply supply your command as a parameter. This function will block until a response is recieved from the car. The data will then be decoded and returned.
 
 	import obd
