@@ -1,13 +1,6 @@
 Welcome to python-OBD
 =====================
 
-Installation
-------------
-
-Run the following command to download/install the latest release from pypi:
-
-	$ pip install obd
-
 Connecting
 ----------
 
