@@ -12,13 +12,15 @@ A `Command` in python-OBD is an object used to query information from the vehicl
 
 	c = obd.commands[1][12] # mode 1, PID 12 (decimal)
 
-Once a connection is made, python-OBD will load a list of the available commands in your car. The `has_command()` function will determine whether or not your car supports the requested command.
+Once a connection is made, python-OBD will determine which commands your car supports. The `has_command()` function can be used check support for any given command.
 
 	import obd
 	connection = obd.OBD()
 
 	if connection.has_command(obd.commands.RPM):
 		...
+
+A list of all supported commands is stored in the `supportedCommands` property of the connection object.
 
 Custom commands
 ---------------
