@@ -14,7 +14,7 @@ A `Command` in python-OBD is an object used to query information from the vehicl
 
 Custom commands
 ---------------
-If the command you need is not in python-OBDs tables, you can create a new `OBDCommand` object. The constructor accepts the following arguments (will become properties).
+If the command you need is not in python-OBDs tables, you can create a new `OBDCommand` object. The constructor accepts the following arguments (each will become a property).
 
 | Argument             | Type     | Description                                         |
 |----------------------|----------|-----------------------------------------------------|
@@ -33,3 +33,15 @@ The `decoder` argument is a function of following form.
 		return (<value>, <unit>)
 
 The `_hex` argument is the data recieved from the car, and is guaranteed to be the size of the `bytes` property specified in the OBDCommand.
+
+For example:
+
+	import obd
+	from obd.utils import unhex
+
+	def rpm(_hex):
+		v = unhex(_hex) # helper function to convert hex to int
+		v = v / 4.0
+		return (v, obd.Unit.RPM)
+
+	c = obd.OBDCommand("RPM", "Engine RPM", "01", "0C", 2, rpm, True)
