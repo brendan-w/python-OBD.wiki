@@ -54,4 +54,4 @@ For example:
 		v = v / 4.0
 		return (v, obd.Unit.RPM)
 
-	c = obd.OBDCommand("RPM", "Engine RPM", "01", "0C", 2, rpm, True)
+	c = obd.OBDCommand("RPM", "Engine RPM", "01", "0C", 2, rpm)
