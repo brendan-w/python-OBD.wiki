@@ -30,8 +30,8 @@ If the command you need is not in python-OBDs tables, you can create a new `OBDC
 |----------------------|----------|--------------------------------------------------------------------------|
 | name                 | string   | (human readability only)                                                 |
 | desc                 | string   | (human readability only)                                                 |
-| mode                 | string   | OBD mode                                                                 |
-| pid                  | string   | OBD PID                                                                  |
+| mode                 | string   | OBD mode (hex)                                                           |
+| pid                  | string   | OBD PID (hex)                                                            |
 | bytes                | int      | Number of bytes expected in response                                     |
 | decoder              | callable | Function used for decoding the hex response                              |
 | supported (optional) | bool     | Flag to prevent the sending of unsupported commands (`False` by default) |
