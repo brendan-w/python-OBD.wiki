@@ -23,4 +23,6 @@ The `query()` function returns `Response` objects. These objects have the follow
 | unit     | The units of the decoded value (see [utils.py](https://github.com/brendanwhitfield/python-OBD/blob/master/obd/utils.py#L37-L57)) |
 | raw_data | The raw serial data recieved from the car |
 
-The `value` property typically contains numeric values, but can also hold complex structures (depending upon the information being decoded).
+The `value` property typically contains numeric values, but can also hold complex structures (depending upon the command being decoded).
+
+If python-OBD is unable to retrieve a response from the car, an empty Response object will be returned. In this case, use `isNull()` to check for response data.
