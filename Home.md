@@ -1,11 +1,11 @@
 Installation
 ------------
 
-Run the following command to download/install the latest release from pypi::
+Run the following command to download/install the latest release from pypi:
 
     $ pip install obd
 
-If you are using a bluetooth connected adapter, you will need to install the following packages::
+If you are using a bluetooth connected adapter, you will need to install the following packages:
 
     $ sudo apt-get install bluetooth bluez-utils blueman
 
