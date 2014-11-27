@@ -20,7 +20,7 @@ Once a connection is made, python-OBD will determine which commands your car sup
 	if connection.has_command(obd.commands.RPM):
 		...
 
-A list of all supported commands is stored in the `supportedCommands` property of the connection object.
+A list of all supported commands is stored in the `supported_commands` property of the connection object.
 
 Custom commands
 ---------------
