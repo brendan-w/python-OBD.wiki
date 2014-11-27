@@ -25,4 +25,4 @@ The `query()` function returns `Response` objects. These objects have the follow
 
 The `value` property typically contains numeric values, but can also hold complex structures (depending upon the command being decoded).
 
-If python-OBD is unable to retrieve a response from the car, an empty Response object will be returned. In this case, use `isNull()` to check for response data.
+If python-OBD is unable to retrieve a response from the car, an empty Response object will be returned. In this case, use `is_null()` to check for response data.
