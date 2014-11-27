@@ -13,3 +13,12 @@ After installing the library, simply `import obd`, and create a new OBD connecti
 	ports = obd.scanSerial()       # return list of valid USB or RF ports
 	print ports                    # ['/dev/ttyUSB0', '/dev/ttyUSB1']
 	connection = obd.OBD(ports[0]) # connect to the first port in the list
+
+To check the status of a connection, use the `is_connected()` function. The `get_port_name()` function will return the name of the connected port.
+
+	import obd
+
+	connection = obd.OBD()
+
+	if connection.is_connected():
+		print connection.get_port_name()
