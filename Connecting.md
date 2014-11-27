@@ -21,4 +21,4 @@ To check the status of a connection, use the `is_connected()` function. The `get
 	connection = obd.OBD()
 
 	if connection.is_connected():
-		print connection.get_port_name()
+		print connection.get_port_name() # '/dev/ttyUSB0'
