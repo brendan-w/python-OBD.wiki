@@ -1,5 +1,6 @@
 + [Home](http://github.com/brendanwhitfield/python-OBD/wiki)
 + [Connecting](http://github.com/brendanwhitfield/python-OBD/wiki/Connecting)
 + [Querying the car](http://github.com/brendanwhitfield/python-OBD/wiki/Querying-the-car)
++ [Query responses](http://github.com/brendanwhitfield/python-OBD/wiki/Query-responses)
 + [OBD commands](http://github.com/brendanwhitfield/python-OBD/wiki/OBD-Commands)
 + [Debug](http://github.com/brendanwhitfield/python-OBD/wiki/Debug)
