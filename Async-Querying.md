@@ -10,9 +10,7 @@ connection.watch(obd.commands.RPM) # tell python-OBD to keep track of the RPM
 print connection.query(obd.commands.RPM) # non-blocking, returns immediately
 ```
 
-The `Async` connection works by maintaining a list of commands, and keeping their `Response`s up-to-date. This way, when the user `query`s the car, the latest response is returned immediately.
-
-`Async` is a subclass of `OBD`, and therefore inherits all of the standard methods. However, `Async` adds a few, in order to manage the list of sensors being watched.
+`Async` is a subclass of `OBD`, and therefore inherits all of the standard methods. However, `Async` adds a few, in order to manage a list of sensors (commands) being watched. It works by maintaining a list of commands, and keeping their `Response`s up-to-date. This way, when the user `query`s the car, the latest response is returned immediately.
 
 watch()
 -------
