@@ -13,5 +13,6 @@ The `query()` function will also check whether the command is supported or not. 
 import obd
 connection = obd.OBD()
 
-r = connection.query(obd.commands.RPM, True) # forces the command to be sent
+# forces the command to be sent
+r = connection.query(obd.commands.RPM, force=True)
 ```
