@@ -18,7 +18,7 @@ Once a connection is made, python-OBD will determine which commands your car sup
 
 ```python
 	import obd
-	connection = obd.OBD()
+	connection = obd.Obd()
 
 	if connection.has_command(obd.commands.RPM):
 		...
