@@ -3,5 +3,6 @@
 + [Querying the car](http://github.com/brendanwhitfield/python-OBD/wiki/Querying-the-car)
 + [Query responses](http://github.com/brendanwhitfield/python-OBD/wiki/Query-responses)
 + [OBD commands](http://github.com/brendanwhitfield/python-OBD/wiki/OBD-Commands)
+    + [Command Tables](http://github.com/brendanwhitfield/python-OBD/wiki/Command-Tables)
 + [Async querying](http://github.com/brendanwhitfield/python-OBD/wiki/Async-Querying)
 + [Debug](http://github.com/brendanwhitfield/python-OBD/wiki/Debug)
