@@ -2,7 +2,7 @@ Commands are sent to the car by calling the connection's `query()` function. Sim
 
 ```python
 import obd
-connection = obd.OBD()
+connection = obd.Obd()
 
 r = connection.query(obd.commands.RPM)
 ```
@@ -11,7 +11,7 @@ The `query()` function will also check whether the command is supported or not. 
 
 ```python
 import obd
-connection = obd.OBD()
+connection = obd.Obd()
 
 # forces the command to be sent
 r = connection.query(obd.commands.RPM, force=True)
