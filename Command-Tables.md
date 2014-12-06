@@ -5,7 +5,7 @@ Mode 01
 |----|---------------------------|-----------------------------------------|
 | 00 | PIDS_A                    | Supported PIDs [01-20]                  |
 | 01 | STATUS                    | Status since DTCs cleared               |
-| 02 | FREEZE_DTC                | Freeze DTC                              |
+| 02 | \<unsupported\>           | \<unsupported\>                         |
 | 03 | FUEL_STATUS               | Fuel System Status                      |
 | 04 | ENGINE_LOAD               | Calculated Engine Load                  |
 | 05 | COOLANT_TEMP              | Engine Coolant Temperature              |
@@ -22,7 +22,7 @@ Mode 01
 | 10 | MAF                       | Air Flow Rate (MAF)                     |
 | 11 | THROTTLE_POS              | Throttle Position                       |
 | 12 | AIR_STATUS                | Secondary Air Status                    |
-| 13 | O2_SENSORS                | O2 Sensors Present                      |
+| 13 | \<unsupported\>           | \<unsupported\>                         |
 | 14 | O2_B1S1                   | O2: Bank 1 - Sensor 1 Voltage           |
 | 15 | O2_B1S2                   | O2: Bank 1 - Sensor 2 Voltage           |
 | 16 | O2_B1S3                   | O2: Bank 1 - Sensor 3 Voltage           |
@@ -32,8 +32,8 @@ Mode 01
 | 1A | O2_B2S3                   | O2: Bank 2 - Sensor 3 Voltage           |
 | 1B | O2_B2S4                   | O2: Bank 2 - Sensor 4 Voltage           |
 | 1C | OBD_COMPLIANCE            | OBD Standards Compliance                |
-| 1D | O2_SENSORS_ALT            | O2 Sensors Present (alternate)          |
-| 1E | AUX_INPUT_STATUS          | Auxiliary input status                  |
+| 1D | \<unsupported\>           | \<unsupported\>                         |
+| 1E | \<unsupported\>           | \<unsupported\>                         |
 | 1F | RUN_TIME                  | Engine Run Time                         |
 | 20 | PIDS_B                    | Supported PIDs [21-40]                  |
 | 21 | DISTANCE_W_MIL            | Distance Traveled with MIL on           |
@@ -68,10 +68,10 @@ Mode 01
 | 3E | CATALYST_TEMP_B1S2        | Catalyst Temperature: Bank 1 - Sensor 2 |
 | 3F | CATALYST_TEMP_B2S2        | Catalyst Temperature: Bank 2 - Sensor 2 |
 | 40 | PIDS_C                    | Supported PIDs [41-60]                  |
-| 41 | STATUS_DRIVE_CYCLE        | Monitor status this drive cycle         |
-| 42 | CONTROL_MODULE_VOLTAGE    | Control module voltage                  |
-| 43 | ABSOLUTE_LOAD             | Absolute load value                     |
-| 44 | COMMAND_EQUIV_RATIO       | Command equivalence ratio               |
+| 41 | \<unsupported\>           | \<unsupported\>                         |
+| 42 | \<unsupported\>           | \<unsupported\>                         |
+| 43 | \<unsupported\>           | \<unsupported\>                         |
+| 44 | \<unsupported\>           | \<unsupported\>                         |
 | 45 | RELATIVE_THROTTLE_POS     | Relative throttle position              |
 | 46 | AMBIANT_AIR_TEMP          | Ambient air temperature                 |
 | 47 | THROTTLE_POS_B            | Absolute throttle position B            |
@@ -82,7 +82,7 @@ Mode 01
 | 4C | THROTTLE_ACTUATOR         | Commanded throttle actuator             |
 | 4D | RUN_TIME_MIL              | Time run with MIL on                    |
 | 4E | TIME_SINCE_DTC_CLEARED    | Time since trouble codes cleared        |
-| 4F | MAX_VALUES                | Various Max values                      |
+| 4F | \<unsupported\>           | \<unsupported\>                         |
 | 50 | MAX_MAF                   | Maximum value for mass air flow sensor  |
 | 51 | FUEL_TYPE                 | Fuel Type                               |
 | 52 | ETHANOL_PERCENT           | Ethanol Fuel Percent                    |
@@ -98,4 +98,4 @@ Mode 01
 | 5C | OIL_TEMP                  | Engine oil temperature                  |
 | 5D | FUEL_INJECT_TIMING        | Fuel injection timing                   |
 | 5E | FUEL_RATE                 | Engine fuel rate                        |
-| 5F | EMISSION_REQ              | Designed emission requirements          |
+| 5F | \<unsupported\>           | \<unsupported\>                         |
