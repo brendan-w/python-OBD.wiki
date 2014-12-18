@@ -89,9 +89,9 @@ Mode 01
 | 53 | EVAP_VAPOR_PRESSURE_ABS   | Absolute Evap system Vapor Pressure     |
 | 54 | EVAP_VAPOR_PRESSURE_ALT   | Evap system vapor pressure              |
 | 55 | SHORT_O2_TRIM_B1          | Short term secondary O2 trim - Bank 1   |
-| 56 | Long_O2_TRIM_B1           | Long term secondary O2 trim - Bank 1    |
+| 56 | LONG_O2_TRIM_B1           | Long term secondary O2 trim - Bank 1    |
 | 57 | SHORT_O2_TRIM_B2          | Short term secondary O2 trim - Bank 2   |
-| 58 | Long_O2_TRIM_B2           | Long term secondary O2 trim - Bank 2    |
+| 58 | LONG_O2_TRIM_B2           | Long term secondary O2 trim - Bank 2    |
 | 59 | FUEL_RAIL_PRESSURE_ABS    | Fuel rail pressure (absolute)           |
 | 5A | RELATIVE_ACCEL_POS        | Relative accelerator pedal position     |
 | 5B | HYBRID_BATTERY_REMAINING  | Hybrid battery pack remaining life      |
