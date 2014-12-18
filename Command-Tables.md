@@ -99,3 +99,15 @@ Mode 01
 | 5D | FUEL_INJECT_TIMING        | Fuel injection timing                   |
 | 5E | FUEL_RATE                 | Engine fuel rate                        |
 | 5F | \<unsupported\>           | \<unsupported\>                         |
+
+Mode 02
+-------
+Mode 02 commands are the same as mode 01, but are metrics from when the last DTC occurred (the freeze frame). To access them by name, simple prepend `DTC_` to the Mode 01 command name.
+
+```python
+import obd
+
+obd.commands.RPM # the Mode 01 command
+# vs.
+obd.commands.DTC_RPM # the Mode 02 command
+```
