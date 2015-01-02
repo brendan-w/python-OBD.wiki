@@ -13,7 +13,11 @@ If python-OBD is unable to retrieve a response from the car, an empty `Response`
 
 ## Units
 
-Unit values can be found in the `Unit` class (enum). To access, `from obd.utils import Unit`.
+Unit values can be found in the `Unit` class (enum).
+
+```python
+from obd.utils import Unit
+```
 
 | Name        | Value              |
 |-------------|--------------------|
