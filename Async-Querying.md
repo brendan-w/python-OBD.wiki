@@ -34,7 +34,7 @@ Subscribes a command to be continuously updated. After calling `watch()`, the `q
 
 *Note: The async loop must be stopped before this function can be called*
 
-Unsubscribes a command from being updated. If no callback is specified, all callbacks are dropped. If a callback is given, only that callback is unsubscribed (all other callbacks remain live).
+Unsubscribes a command from being updated. If no callback is specified, all callbacks for that command are dropped. If a callback is given, only that callback is unsubscribed (all others remain live).
 
 #### Async.unwatch_all()
 
