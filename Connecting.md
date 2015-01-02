@@ -16,13 +16,12 @@ print ports                    # ['/dev/ttyUSB0', '/dev/ttyUSB1']
 connection = obd.OBD(ports[0]) # connect to the first port in the list
 ```
 
-To check the status of a connection, use the `is_connected()` function. The `get_port_name()` function will return the name of the connected port.
+## Methods
 
-```python
-import obd
+#### OBD.is_connected()
 
-connection = obd.OBD()
+Returns a boolean for whether a connection was established.
 
-if connection.is_connected():
-	print connection.get_port_name() # '/dev/ttyUSB0'
-```
+#### OBD.get_port_name()
+
+Returns the string name for the currently connected port (`"/dev/ttyUSB0"`). If no connection was made, this function returns `"Not connected to any port"`.
