@@ -18,6 +18,10 @@ connection = obd.OBD(ports[0]) # connect to the first port in the list
 
 ## Methods
 
+#### OBD.query(command, force=False)
+
+Sends an `OBDCommand` to the car, and returns a `Response` object. This function will block until a response is recieved from the car. This function will also check whether the given command is supported by your car. If a command is not marked as supported, it will not be sent to the car, and an empty `Response` will be returned. To force an unsupported command to be sent, there is an optional `force` parameter for your convenience.
+
 #### OBD.is_connected()
 
 Returns a boolean for whether a connection was established.
@@ -25,3 +29,11 @@ Returns a boolean for whether a connection was established.
 #### OBD.get_port_name()
 
 Returns the string name for the currently connected port (`"/dev/ttyUSB0"`). If no connection was made, this function returns `"Not connected to any port"`.
+
+#### OBD.has_command(command)
+
+Returns a boolean for whether a command is supported by both the car and python-OBD
+
+#### OBD.close()
+
+Closes the connection.
