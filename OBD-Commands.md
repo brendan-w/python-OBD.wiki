@@ -16,18 +16,18 @@ c = obd.commands[1][12] # mode 1, PID 12 (RPM)
 
 ## Methods
 
-##### Commands.has_command(self, command):
+##### Commands.has_command(command):
 
 Checks the internal command tables for the existance of the given `OBDCommand` object.
 
 - - -
 
-##### Commands.has_name(self, name):
+##### Commands.has_name(name):
 
 Checks the internal command tables for a command with the given name. This is also the function of the `in` operator.
 
 - - -
 
-##### Commands.has_pid(self, mode, pid):
+##### Commands.has_pid(mode, pid):
 
 Checks the internal command tables for a command with the given mode and PID.
