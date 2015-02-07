@@ -24,17 +24,25 @@ Sends an `OBDCommand` to the car, and returns a `Response` object. This function
 
 *For non-blocking querying, see [Async Querying](https://github.com/brendanwhitfield/python-OBD/wiki/Async-Querying)*
 
+- - -
+
 ##### OBD.is_connected()
 
 Returns a boolean for whether a connection was established.
+
+- - -
 
 ##### OBD.get_port_name()
 
 Returns the string name for the currently connected port (`"/dev/ttyUSB0"`). If no connection was made, this function returns `"Not connected to any port"`.
 
+- - -
+
 ##### OBD.supports(command)
 
 Returns a boolean for whether a command is supported by both the car and python-OBD
+
+- - -
 
 ##### OBD.close()
 
