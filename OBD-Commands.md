@@ -14,18 +14,6 @@ c = obd.commands['RPM']
 c = obd.commands[1][12] # mode 1, PID 12 (RPM)
 ```
 
-Once a connection is made, python-OBD will determine which commands your car supports. The `has_command()` function can be used check support for any given command.
-
-```python
-	import obd
-	connection = obd.OBD()
-
-	if connection.has_command(obd.commands.RPM):
-		...
-```
-
-A list of all supported commands is stored in the `supported_commands` property of the connection object.
-
 ## Methods
 
 ##### Commands.has_command(self, command):
