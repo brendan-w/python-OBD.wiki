@@ -26,40 +26,20 @@ Once a connection is made, python-OBD will determine which commands your car sup
 
 A list of all supported commands is stored in the `supported_commands` property of the connection object.
 
-Custom commands
----------------
-If the command you need is not in python-OBDs tables, you can create a new `OBDCommand` object. The constructor accepts the following arguments (each will become a property).
+## Methods
 
-| Argument             | Type     | Description                                                              |
-|----------------------|----------|--------------------------------------------------------------------------|
-| name                 | string   | (human readability only)                                                 |
-| desc                 | string   | (human readability only)                                                 |
-| mode                 | string   | OBD mode (hex)                                                           |
-| pid                  | string   | OBD PID (hex)                                                            |
-| bytes                | int      | Number of bytes expected in response                                     |
-| decoder              | callable | Function used for decoding the hex response                              |
-| supported (optional) | bool     | Flag to prevent the sending of unsupported commands (`False` by default) |
+##### Commands.has_command(self, command):
 
-The `decoder` argument is a function of following form.
+Checks the internal command tables for the existance of the given `OBDCommand` object.
 
-```python
-	def <name>(_hex):
-		...
-		return (<value>, <unit>)
-```
+- - -
 
-The `_hex` argument is the data recieved from the car, and is guaranteed to be the size of the `bytes` property specified in the OBDCommand.
+##### Commands.has_name(self, name):
 
-For example:
+Checks the internal command tables for a command with the given name. This is also the function of the `in` operator.
 
-```python
-from obd import OBDCommand
-from obd.utils import unhex
+- - -
 
-def rpm(_hex):
-	v = unhex(_hex) # helper function to convert hex to int
-	v = v / 4.0
-	return (v, obd.Unit.RPM)
+##### Commands.has_pid(self, mode, pid):
 
-c = OBDCommand("RPM", "Engine RPM", "01", "0C", 2, rpm)
-```
+Checks the internal command tables for a command with the given mode and PID.
