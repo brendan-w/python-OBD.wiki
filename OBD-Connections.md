@@ -32,7 +32,7 @@ Returns a boolean for whether a connection was established.
 
 Returns the string name for the currently connected port (`"/dev/ttyUSB0"`). If no connection was made, this function returns `"Not connected to any port"`.
 
-##### OBD.has_command(command)
+##### OBD.supports(command)
 
 Returns a boolean for whether a command is supported by both the car and python-OBD
 
