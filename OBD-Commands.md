@@ -53,7 +53,7 @@ The `_hex` argument is the data recieved from the car, and is guaranteed to be t
 For example:
 
 ```python
-import obd
+from obd import OBDCommand
 from obd.utils import unhex
 
 def rpm(_hex):
@@ -61,5 +61,5 @@ def rpm(_hex):
 	v = v / 4.0
 	return (v, obd.Unit.RPM)
 
-c = obd.OBDCommand("RPM", "Engine RPM", "01", "0C", 2, rpm)
+c = OBDCommand("RPM", "Engine RPM", "01", "0C", 2, rpm)
 ```
