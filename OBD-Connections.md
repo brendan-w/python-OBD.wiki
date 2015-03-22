@@ -3,7 +3,7 @@ After installing the library, simply `import obd`, and create a new OBD connecti
 ```python
 import obd
 
-connection = obd.OBD() # create connection object
+connection = obd.OBD() # auto connect
 
 # OR
 
