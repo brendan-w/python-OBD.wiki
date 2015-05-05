@@ -41,3 +41,8 @@ obd.commands.has_name('RPM') # True
 ##### Commands.has_pid(mode, pid):
 
 Checks the internal command tables for a command with the given mode and PID.
+
+```python
+import obd
+obd.commands.has_pid(1, 12) #True
+```
