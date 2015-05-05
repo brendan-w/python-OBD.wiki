@@ -111,3 +111,45 @@ obd.commands.RPM # the Mode 01 command
 # vs.
 obd.commands.DTC_RPM # the Mode 02 command
 ```
+
+Mode 03
+-------
+Mode 03 contains a single command `GET_DTC` which requests all diagnostic trouble codes from the vehicle's engine.
+
+|PID  | Name    | Description                             |
+|-----|---------|-----------------------------------------|
+| N/A | GET_DTC | Get Diagnostic Trouble Codes            |
+
+This command requests all diagnostic trouble codes from the vehicle's engine. The `value` field of the response object will contain a list of tuples, where each tuple contains the DTC, and a string description of that DTC (if available).
+
+```python
+import obd
+connection = obd.OBD()
+r = connection.query(obd.commands.GET_DTC)
+print(r.value)
+
+'''
+example output:
+[
+  ("P0030", "HO2S Heater Control Circuit"),
+  ("P1367", "Unknown error code")
+]
+'''
+```
+
+Mode 04
+-------
+
+|PID  | Name      | Description                             |
+|-----|-----------|-----------------------------------------|
+| N/A | CLEAR_DTC | Clear DTCs and Freeze data              |
+
+
+Mode 07
+-------
+
+The return value will be encoded in the same structure as the Mode 03 `GET_DTC` command.
+
+|PID  | Name           | Description                  |
+|-----|----------------|------------------------------|
+| N/A | GET_FREEZE_DTC | Get Freeze DTCs              |
