@@ -18,7 +18,7 @@ c = obd.commands[1][12] # mode 1, PID 12 (RPM)
 
 ##### Commands.has_command(command):
 
-Checks the internal command tables for the existance of the given `OBDCommand` object.
+Checks the internal command tables for the existance of the given `OBDCommand` object. Commands are compared by mode and PID value.
 
 - - -
 
@@ -44,5 +44,5 @@ Checks the internal command tables for a command with the given mode and PID.
 
 ```python
 import obd
-obd.commands.has_pid(1, 12) #True
+obd.commands.has_pid(1, 12) # True
 ```
