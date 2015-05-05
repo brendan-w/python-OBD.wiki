@@ -26,6 +26,16 @@ Checks the internal command tables for the existance of the given `OBDCommand` o
 
 Checks the internal command tables for a command with the given name. This is also the function of the `in` operator.
 
+```python
+import obd
+
+obd.commands.has_name('RPM') # True
+
+# OR
+
+'RPM' in obd.commands # True
+```
+
 - - -
 
 ##### Commands.has_pid(mode, pid):
