@@ -1,10 +1,11 @@
 The `query()` function returns `Response` objects. These objects have the following properties:
 
-| Property | Description                               |
-|----------|-------------------------------------------|
-| value    | The decoded value from the car            |
-| unit     | The units of the decoded value            |
-| raw_data | The raw serial data recieved from the car |
+| Property | Description                                                            |
+|----------|------------------------------------------------------------------------|
+| value    | The decoded value from the car                                         |
+| unit     | The units of the decoded value                                         |
+| command  | The `OBDCommand` object that triggered this response                     |
+| message  | The internal `Message` object containing the raw response from the car |
 | time     | Timestamp of response (as given by [`time.time()`](https://docs.python.org/2/library/time.html#time.time)) |
 
 The `value` property typically contains numeric values, but can also hold complex structures (depending upon the command being decoded).
