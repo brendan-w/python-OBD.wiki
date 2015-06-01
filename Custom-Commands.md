@@ -10,6 +10,8 @@ If the command you need is not in python-OBDs tables, you can create a new `OBDC
 | decoder              | callable | Function used for decoding the hex response                              |
 | supported (optional) | bool     | Flag to prevent the sending of unsupported commands (`False` by default) |
 
+*When the command is sent, the `mode` and `pid` properties are simply concatenated. For unusual codes that don't follow the `mode + pid` structure, feel free to use just one, while setting the other to an empty string.*
+
 The `decoder` argument is a function of following form.
 
 ```python
