@@ -1,3 +1,4 @@
+<!--
 + [Home](http://github.com/brendanwhitfield/python-OBD/wiki)
 + [OBD Connections](http://github.com/brendanwhitfield/python-OBD/wiki/OBD-Connections)
 + [Query responses](http://github.com/brendanwhitfield/python-OBD/wiki/Query-responses)
@@ -6,3 +7,4 @@
     + [Custom Commands](https://github.com/brendanwhitfield/python-OBD/wiki/Custom-Commands)
 + [Async querying](http://github.com/brendanwhitfield/python-OBD/wiki/Async-Querying)
 + [Debug](http://github.com/brendanwhitfield/python-OBD/wiki/Debug)
+-->
