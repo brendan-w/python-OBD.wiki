@@ -1,2 +1,2 @@
-Moved to [python-obd.readthedocs.org](http://python-obd.readthedocs.org/en/latest/)
-=====================================
+Moved to [readthedocs](http://python-obd.readthedocs.org/en/latest/)
+======================
