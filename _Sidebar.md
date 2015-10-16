@@ -1,4 +1,4 @@
-Docs have been moved to [readthedocs](http://python-obd.readthedocs.org/en/latest/)
+Docs have been moved to [python-obd.readthedocs.org](http://python-obd.readthedocs.org/en/latest/)
 
 <!--
 + [Home](http://github.com/brendanwhitfield/python-OBD/wiki)
