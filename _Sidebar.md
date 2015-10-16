@@ -1,3 +1,5 @@
+Docs have been moved to [readthedocs](http://python-obd.readthedocs.org/en/latest/)
+
 <!--
 + [Home](http://github.com/brendanwhitfield/python-OBD/wiki)
 + [OBD Connections](http://github.com/brendanwhitfield/python-OBD/wiki/OBD-Connections)
